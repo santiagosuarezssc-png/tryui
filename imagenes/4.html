@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Frutas y su importancia</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* FONDO */
+
+body{
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("c:/Users/SANTI  SUAREZ/OneDrive/Desktop/actividad.python/docs/fondo 1.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    background-attachment:fixed;
+
+    color:white;
+
+}
+
+/* TITULOS */
+
+h1{
+
+    text-shadow:
+    -2px -2px 0px #000,
+     2px -2px 0px #000,
+    -2px  2px 0px #000,
+     2px  2px 0px #000,
+     0px  0px 20px #00b4d8;
+
+    font-weight:bold;
+
+}
+
+/* CAROUSEL */
+
+.carousel img{
+
+    max-height:500px;
+
+    object-fit:contain;
+
+    border-radius:20px;
+
+    border:3px solid #f4b400;
+
+}
+
+/* LIST GROUP */
+
+.list-group-item{
+
+    background-color:#1b263b;
+
+    color:white;
+
+    border:1px solid #f4b400;
+
+    font-size:20px;
+
+}
+
+/* BOTONES */
+
+.btn{
+
+    transition:0.3s;
+
+}
+
+.btn:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0px 0px 15px #f4b400;
+
+}
+
+/* COLLAPSE */
+
+.collapse-card{
+
+    background-color:rgba(27,38,59,0.9);
+
+    padding:20px;
+
+    border-radius:20px;
+
+    border:2px solid #00b4d8;
+
+    margin-top:10px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- TITULO -->
+
+<h1 class="text-center mt-4">
+
+     Frutas y su importancia en Blox Fruits 
+
+</h1>
+
+<p class="text-center fs-4 mt-3">
+
+    Descubre las frutas más importantes para PvP, trades,
+    farmeo y las mejores opciones para comenzar en cada mar.
+
+</p>
+
+<!-- CAROUSEL -->
+
+<div class="container mt-5">
+
+<div id="carouselExample" class="carousel slide">
+
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+
+      <img src="c:\Users\SANTI  SUAREZ\OneDrive\Desktop\actividad.python\docs\leopard.jpg"
+      class="d-block w-100">
+
+    </div>
+
+    <div class="carousel-item">
+
+      <img src="c:\Users\SANTI  SUAREZ\OneDrive\Desktop\actividad.python\docs\kit.jpg"
+      class="d-block w-100">
+
+    </div>
+
+    <div class="carousel-item">
+
+      <img src="c:\Users\SANTI  SUAREZ\OneDrive\Desktop\actividad.python\docs\dough.jpg"
+      class="d-block w-100">
+
+    </div>
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+
+    <span class="carousel-control-prev-icon"></span>
+
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+
+    <span class="carousel-control-next-icon"></span>
+
+  </button>
+
+</div>
+
+</div>
+
+<!-- LIST GROUP -->
+
+<div class="container mt-5">
+
+<h2 class="text-center mb-4">
+
+     Mejores frutas para iniciar 
+
+</h2>
+
+<ul class="list-group">
+
+  <li class="list-group-item">
+
+     First Sea → Light Fruit
+
+  </li>
+
+  <li class="list-group-item">
+
+     Second Sea → Buddha Fruit
+
+  </li>
+
+  <li class="list-group-item">
+
+     Third Sea → Dough Fruit
+
+  </li>
+
+</ul>
+
+</div>
+
+<!-- COLLAPSE -->
+
+<div class="container mt-5">
+
+<h2 class="text-center mb-4">
+
+     Información PvP y Trades 
+
+</h2>
+
+<!-- BOTON 1 -->
+
+<p class="text-center">
+
+  <button class="btn btn-warning"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#leopard">
+
+    Leopard Fruit
+
+  </button>
+
+</p>
+
+<div class="collapse" id="leopard">
+
+  <div class="collapse-card">
+
+    Leopard es una de las mejores frutas para PvP gracias a
+    su enorme daño y velocidad. También tiene muchísimo valor
+    en trades por ser una fruta muy rara.
+
+  </div>
+
+</div>
+
+<!-- BOTON 2 -->
+
+<p class="text-center mt-4">
+
+  <button class="btn btn-warning"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#dough">
+
+    Dough Fruit
+
+  </button>
+
+</p>
+
+<div class="collapse" id="dough">
+
+  <div class="collapse-card">
+
+    Dough destaca por sus combos en PvP y por ser una fruta
+    muy utilizada en raids y batallas competitivas.
+
+  </div>
+
+</div>
+
+<!-- BOTON 3 -->
+
+<p class="text-center mt-4">
+
+  <button class="btn btn-warning"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#kitsune">
+
+    Kitsune Fruit
+
+  </button>
+
+</p>
+
+<div class="collapse" id="kitsune">
+
+  <div class="collapse-card">
+
+    Kitsune es considerada una de las frutas más poderosas
+    del juego debido a su movilidad, daño y enorme valor
+    en intercambios.
+
+  </div>
+
+</div>
+
+</div>
+
+<!-- EXTRA CARD -->
+
+<div class="container mt-5">
+
+<div class="card text-center"
+style="background-color:rgba(27,38,59,0.9);
+border:2px solid #f4b400; color:white;">
+
+  <div class="card-body">
+
+    <h3 class="card-title">
+
+         Consejo para nuevos jugadores
+
+    </h3>
+
+    <p class="card-text fs-5">
+
+        Si estás comenzando en Blox Fruits, la mejor fruta
+        para farmear rápidamente es Light gracias a su velocidad
+        y ataques de largo alcance.
+
+    </p>
+
+    <a href="https://blox-fruits.fandom.com/wiki/Blox_Fruits_Wiki"
+       target="_blank"
+       class="btn btn-primary">
+
+       Ver Wiki Oficial
+
+    </a>
+
+  </div>
+
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

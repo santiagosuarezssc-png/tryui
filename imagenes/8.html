@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Comunidad y Eventos</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* FONDO */
+
+body{
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("imagenes/fondo 1.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    background-attachment:fixed;
+
+    color:white;
+
+}
+
+
+
+/* TITULO */
+
+h1{
+
+    text-shadow:
+    -2px -2px 0px #000,
+     2px -2px 0px #000,
+    -2px  2px 0px #000,
+     2px  2px 0px #000,
+     0px 0px 20px #00b4d8;
+
+    font-weight:bold;
+
+    font-size:60px;
+
+}
+
+/* SUBTITULO */
+
+.subtitulo{
+
+    font-size:24px;
+
+    text-shadow:0px 0px 10px #000;
+
+}
+
+/* ALERT */
+
+.alert{
+
+    background-color:rgba(27,38,59,0.9);
+
+    border:2px solid #f4b400;
+
+    color:white;
+
+    font-size:22px;
+
+    box-shadow:0px 0px 15px #f4b400;
+
+}
+
+/* COUNTDOWN */
+
+.countdown{
+
+    color:#f4b400;
+
+    font-size:35px;
+
+    font-weight:bold;
+
+    text-shadow:0px 0px 10px #f4b400;
+
+}
+
+/* CAROUSEL */
+
+.carousel img{
+
+    height:500px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    border:3px solid #f4b400;
+
+}
+
+/* ACCORDION */
+
+.accordion-button{
+
+    background-color:#1b263b;
+
+    color:white;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+.accordion-button:not(.collapsed){
+
+    background-color:#1b6ca8;
+
+    color:white;
+
+}
+
+.accordion-body{
+
+    background-color:#415a77;
+
+    color:white;
+
+    font-size:18px;
+
+}
+
+/* LIST GROUP */
+
+.list-group-item{
+
+    background-color:#1b263b;
+
+    color:white;
+
+    border:1px solid #f4b400;
+
+    font-size:20px;
+
+}
+
+/* CARDS */
+
+.card{
+
+    background-color:rgba(27,38,59,0.95);
+
+    border:2px solid #f4b400;
+
+    color:white;
+
+    transition:0.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0px 0px 20px #f4b400;
+
+}
+
+.card-title{
+
+    color:#00b4d8;
+
+    font-size:28px;
+
+}
+
+/* BOTONES */
+
+.btn-custom{
+
+    background-color:#f4b400;
+
+    color:black;
+
+    font-weight:bold;
+
+    border:none;
+
+    transition:0.3s;
+
+}
+
+.btn-custom:hover{
+
+    background-color:#00b4d8;
+
+    color:white;
+
+    transform:scale(1.05);
+
+    box-shadow:0px 0px 15px #00b4d8;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+
+<!-- TITULO -->
+
+<h1 class="text-center mt-5">
+
+ EVENTOS DE BLOX FRUITS 
+
+</h1>
+
+<p class="text-center subtitulo mt-4">
+
+Participa en raids, PvP, Double XP,
+torneos y eventos especiales de la comunidad.
+
+</p>
+
+
+
+
+<!-- ACCORDION -->
+
+<div class="container mt-5">
+
+<h2 class="text-center mb-4">
+
+ Eventos Activos
+
+</h2>
+
+<div class="accordion" id="accordionExample">
+
+<div class="accordion-item">
+
+<h2 class="accordion-header">
+
+<button class="accordion-button"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#evento1">
+
+ Doble XP los fines de semana
+
+</button>
+
+</h2>
+
+<div id="evento1"
+class="accordion-collapse collapse show">
+
+<div class="accordion-body">
+
+Durante este evento todos los jugadores
+obtienen doble experiencia para subir de nivel
+más rápido.
+
+</div>
+
+</div>
+
+</div>
+
+<div class="accordion-item">
+
+<h2 class="accordion-header">
+
+<button class="accordion-button collapsed"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#evento2">
+
+ Torneo PvP
+
+</button>
+
+</h2>
+
+<div id="evento2"
+class="accordion-collapse collapse">
+
+<div class="accordion-body">
+
+Los mejores jugadores de la comunidad
+compiten por frutas raras y recompensas especiales.
+
+</div>
+
+</div>
+
+</div>
+
+<div class="accordion-item">
+
+<h2 class="accordion-header">
+
+<button class="accordion-button collapsed"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#evento3">
+
+ Sorteos de frutas
+
+</button>
+
+</h2>
+
+<div id="evento3"
+class="accordion-collapse collapse">
+
+<div class="accordion-body">
+
+La comunidad organiza sorteos de frutas
+míticas y permanentes para los jugadores.
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- LIST GROUP -->
+
+<div class="container mt-5">
+
+<h2 class="text-center mb-4">
+
+ Actividades de la comunidad
+
+</h2>
+
+<ul class="list-group">
+
+<li class="list-group-item">
+
+ Combates PvP diarios
+
+</li>
+
+<li class="list-group-item">
+
+ Raids en grupo
+
+</li>
+
+<li class="list-group-item">
+
+ Noticias y filtraciones
+
+</li>
+
+<li class="list-group-item">
+
+ Retos especiales
+
+</li>
+
+<li class="list-group-item">
+
+ Eventos de Discord
+
+</li>
+
+</ul>
+
+</div>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
